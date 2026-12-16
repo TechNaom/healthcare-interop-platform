@@ -80,10 +80,10 @@ Full rationale in [TEST_STRATEGY.md](TEST_STRATEGY.md).
 
 | Tool | Status on this machine | Notes |
 |---|---|---|
-| **Python 3.12** | ✅ Installed | |
-| **Git** | ✅ Installed | |
-| **GitHub CLI** | ✅ Installed & authenticated | |
-| **Docker Desktop** | ❌ **Not installed — required before Phase 0** | Everything else runs inside it |
+| **Python 3.12** | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Installed | |
+| **Git** | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Installed | |
+| **GitHub CLI** | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Installed & authenticated | |
+| **Docker Desktop** | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> **Not installed — required before Phase 0** | Everything else runs inside it |
 | Java runtime | Optional | Only to *run* Synthea locally; the generated fixtures are committed, so most work doesn't need it |
 
 Nothing else. No cloud CLI, no `kubectl`, no Terraform, no C++ toolchain.

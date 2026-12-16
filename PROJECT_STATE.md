@@ -82,17 +82,17 @@ correctness (findings: 1 comment typo fixed; DiagnosticReport/OBR-25 now built).
 
 | Week | Focus | State |
 |---|---|---|
-| 1 | Foundations only | ✅ merged |
-| 2 | Canonical model: drafted, revised, signed off | ✅ model built + ADR-001 gate cleared |
-| 3 | Skeletons (gRPC stub deferred — ADR-006) | ✅ gateway skeleton + health done |
-| 4–5 | HL7 ingestion built, then hardened | ✅ MLLP listener + parse + route + ACK/NACK |
-| 6 | HL7→FHIR mapping, FHIR CRUD core | ✅ HL7→canonical + canonical→FHIR; Patient/Encounter/Observation/ServiceRequest read+write |
-| 7 | FHIR completeness | ✅ Patient/Encounter/Observation/ServiceRequest/DiagnosticReport read+write; identifier search on Patient/Encounter/Observation/DiagnosticReport |
+| 1 | Foundations only | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> merged |
+| 2 | Canonical model: drafted, revised, signed off | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> model built + ADR-001 gate cleared |
+| 3 | Skeletons (gRPC stub deferred — ADR-006) | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> gateway skeleton + health done |
+| 4–5 | HL7 ingestion built, then hardened | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> MLLP listener + parse + route + ACK/NACK |
+| 6 | HL7→FHIR mapping, FHIR CRUD core | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> HL7→canonical + canonical→FHIR; Patient/Encounter/Observation/ServiceRequest read+write |
+| 7 | FHIR completeness | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Patient/Encounter/Observation/ServiceRequest/DiagnosticReport read+write; identifier search on Patient/Encounter/Observation/DiagnosticReport |
 | 8 | Python validator hardening (C++ deferred — ADR-006) | ⬜ |
-| 9 | Persistence, RBAC, audit log, KeyManager | ✅ Postgres+Alembic, encryption at rest, JWT auth + RBAC + minimum-necessary, real Keycloak JWKS + Vault-backed keys |
-| 10 | Safe Harbor de-id, OpenTelemetry | ✅ de-id store + OTel metrics/Prometheus + distributed tracing (ingest + gateway spans, OTLP export) |
-| 11 | Integration testing + bug-fix buffer | ✅ DB-grant compliance tests, rate limiting, Helm chart, compose demo, synthetic population + load test |
-| 12 | Stabilization, demo, retrospective | 🔨 demo + cloud-native artifacts done; final hardening/retrospective open |
+| 9 | Persistence, RBAC, audit log, KeyManager | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Postgres+Alembic, encryption at rest, JWT auth + RBAC + minimum-necessary, real Keycloak JWKS + Vault-backed keys |
+| 10 | Safe Harbor de-id, OpenTelemetry | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> de-id store + OTel metrics/Prometheus + distributed tracing (ingest + gateway spans, OTLP export) |
+| 11 | Integration testing + bug-fix buffer | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> DB-grant compliance tests, rate limiting, Helm chart, compose demo, synthetic population + load test |
+| 12 | Stabilization, demo, retrospective | <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/hammer.svg" width="16" height="16" align="center" alt=""> demo + cloud-native artifacts done; final hardening/retrospective open |
 
 ## Architecture decisions (authoritative log: [docs/DECISIONS.md](docs/DECISIONS.md))
 
